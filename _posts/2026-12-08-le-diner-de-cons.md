@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Le Dîner de Cons
-date: 2026-10-29
+date: 2026-12-09
 ---
 
 In 1998, the Francis Veber film "Le Dîner de Cons" was released in France, where it became an instant classic.  In the story, a group of wealthy individuals participate in a regular game in which they each invite an "idiot" to a dinner party to be subtly ridiculed, and they compete to see whose idiot provided the most entertainment. It's very funny and well worth a watch.  
